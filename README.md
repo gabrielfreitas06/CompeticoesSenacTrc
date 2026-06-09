@@ -1,0 +1,2 @@
+# CompeticoesSenacTrc
+Treinamento das competições
